@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "daisyui/daisyui.css";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --color-brand-orange: #d55924;
+  --color-brand-green: #046A5E;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideRight {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(0); }
+}
+
+/* Pour que le scroll soit fluide */
+.chat-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.chat-container::-webkit-scrollbar-thumb {
+  background: #1A6B4A;
+  border-radius: 10px;
+}
+
+.chat-container::-webkit-scrollbar-thumb:hover {
+  background: #155d3f;
+}
+
+/* Audio player dans les messages */
+audio.audio-msg::-webkit-media-controls-panel {
+  background: transparent;
+}
+
+audio::-webkit-media-controls-enclosure {
+  border-radius: 8px;
+}
+
+audio {
+  border-radius: 8px;
+  outline: none;
+}

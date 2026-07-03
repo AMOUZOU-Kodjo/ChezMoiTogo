@@ -1,0 +1,21 @@
+# --- Fichiers sensibles ---
+.env
+.env.local
+.env.*.local
+
+# --- Dépendances (Ne jamais pousser) ---
+/api/vendor/
+/api/node_modules/
+/web/node_modules/
+/mobile/node_modules/
+
+# --- Logs et cache Laravel ---
+/api/storage/framework/cache/*
+/api/storage/framework/sessions/*
+/api/storage/framework/views/*
+/api/storage/logs/*
+
+# --- Système et IDE ---
+.DS_Store
+.vscode/
+.idea/
